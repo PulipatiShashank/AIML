@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Legal Guide (Constitution of India)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Legal Guide (Constitution of India)</h1>
+    <p class="disclaimer">Educational tool, not legal advice.</p>
+    <p id="health" class="health">Checking index...</p>
+  </header>
+
+  <main>
+    <section class="ingest">
+      <h2>Ingest Constitution PDF</h2>
+      <input type="file" id="pdfFile" accept="application/pdf" />
+      <button id="ingestBtn">Ingest PDF</button>
+      <p id="ingestStatus"></p>
+    </section>
+
+    <section class="ask">
+      <h2>Ask a Question</h2>
+      <textarea id="question" rows="5" placeholder="Describe your situation or ask a question..."></textarea>
+      <label>Top K: <input id="topk" type="number" value="5" min="1" max="20" /></label>
+      <button id="askBtn">Ask</button>
+      <div id="answer"></div>
+    </section>
+
+    <section class="history">
+      <h2>History (this session)</h2>
+      <ul id="historyList"></ul>
+    </section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html> 

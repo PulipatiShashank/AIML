@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.pyc
+.data/
+data/
+app/__pycache__/
+app/rag/__pycache__/
+cache/
+chroma/
+models/ 
